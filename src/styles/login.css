@@ -25,16 +25,21 @@ body {
 }
 
 .header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   padding: 24px 20px 8px;
   text-align: center;
 }
 
 .logo {
-  width: 150px;
-  height: 150px;
+  width: 120px;      /* reduced from 150 */
+  height: auto;
   object-fit: contain;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
+  display: block;
 }
+
 
 .app-title .app-name {
   margin: 0;
@@ -44,10 +49,13 @@ body {
 }
 
 .subtitle {
-  margin: 4px 0 0;
+  margin: 6px auto 0;
   font-size: 14px;
   color: var(--muted);
+  max-width: 240px;
+  text-align: center;
 }
+
 
 .container {
   flex: 1;

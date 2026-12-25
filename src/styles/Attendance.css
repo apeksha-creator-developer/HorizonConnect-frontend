@@ -1,0 +1,266 @@
+/* Attendance.css */
+
+/* Base layout */
+.attendance-page {
+  min-height: 100vh;
+  padding: 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #222;
+
+  background: linear-gradient(
+    135deg,
+    #a18cd1,
+    #fbc2eb,
+    #8ec5fc,
+    #e0c3fc
+  );
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Center container */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  gap: 16px;
+}
+
+/* Card base */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  padding: 16px;
+}
+
+/* Header */
+.header-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  font-size: 52px;
+  color: #6b7cff;
+}
+
+.student-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.student-name {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.academic-year,
+.class-summary {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.header-right {
+  text-align: right;
+}
+
+.overall-label {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.overall-percentage {
+  margin: 2px 0 0;
+  font-size: 2rem;
+  color: #1f2937;
+}
+
+/* Section title */
+.section-header h3 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: #1f2937;
+}
+
+/* Subject list */
+.subjects-list {
+  display: grid;
+  gap: 12px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+/* Subject row */
+.subject-item {
+  display: grid;
+  grid-template-columns: 1fr minmax(180px, 2fr) 80px;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #eef0f5;
+  border-radius: 12px;
+  background: #fcfdff;
+}
+
+/* Left info */
+.subject-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.subject-name {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.subject-classes {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Progress */
+.subject-progress {
+  display: grid;
+  gap: 6px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #e9edf7;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.progress-fill.good {
+  background: linear-gradient(90deg, #4ade80, #22c55e);
+}
+
+.progress-fill.risk {
+  background: linear-gradient(90deg, #f59e0b, #f97316);
+}
+
+.status {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.status.good { color: #16a34a; }
+.status.risk { color: #d97706; }
+
+.at-risk-note {
+  font-size: 0.82rem;
+  color: #9a5410;
+}
+
+/* Right percentage */
+.subject-percentage {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.percent-text {
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Summary grid — FIXED */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+.summary-card {
+  width: 100%;
+  border: 1px solid #eef0f5;
+  border-radius: 12px;
+  background: #fcfdff;
+  padding: 14px;
+  display: grid;
+  gap: 6px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+
+.summary-title {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.summary-value {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+/* Tones */
+.tone-green .summary-value { color: #16a34a; }
+.tone-amber .summary-value { color: #d97706; }
+.tone-red   .summary-value { color: #dc2626; }
+.tone-blue  .summary-value { color: #2563eb; }
+
+/* Hover */
+.subject-item:hover,
+.summary-card:hover,
+.header-card:hover {
+  box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+  transition: all 0.2s ease;
+}
+
+/* Large screens polish */
+@media (min-width: 1024px) {
+  .attendance-page {
+    padding: 24px;
+  }
+
+  .container {
+    gap: 20px;
+  }
+
+  .subject-item {
+    grid-template-columns: 1.1fr 2.2fr 90px;
+    padding: 14px;
+  }
+
+  .overall-percentage {
+    font-size: 2.4rem;
+  }
+}
+@media (min-width: 768px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,160 @@
+.ann-container {
+  padding: 40px 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb, #8ec5fc);
+  font-family: Arial, sans-serif;
+}
+
+.ann-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.ann-header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.ann-date {
+  background: white;
+  color: #6b46c1;
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 30px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.ann-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.ann-filters button {
+  padding: 10px 22px;
+  border-radius: 25px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ann-filters button.active,
+.ann-filters button:hover {
+  background: white;
+  color: #6b46c1;
+}
+
+.ann-grid {
+  display: grid;
+  gap: 25px;
+}
+
+.ann-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeUp 0.6s ease;
+}
+
+.ann-card h2 {
+  color: #6b46c1;
+  margin: 15px 0;
+}
+
+.ann-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.ann-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.badge.scholarship {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.badge.academic {
+  background: #fce7f3;
+  color: #c026d3;
+}
+
+.badge.administrative {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.badge.urgent {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.time {
+  font-size: 13px;
+  text-align: right;
+  color: #666;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 15px;
+  color: #d946ef;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.featured {
+  background: linear-gradient(135deg, #6b46c1, #8b5cf6, #d946ef);
+  color: white;
+}
+
+.featured h2,
+.featured p,
+.featured .time {
+  color: white;
+}
+
+.featured-badge {
+  background: white;
+  color: #6b46c1;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  float: right;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .ann-header h1 {
+    font-size: 2.2rem;
+  }
+}

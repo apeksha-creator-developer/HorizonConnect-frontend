@@ -1,0 +1,140 @@
+/* ================= PAGE ================= */
+.tt-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb, #8ec5fc, #e0c3fc);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Smooth gradient animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.tt-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Main card */
+.tt-card {
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ================= HEADER ================= */
+
+.tt-header {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin-bottom: 22px;
+}
+
+.tt-header h1 {
+  font-size: 24px;
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.tt-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* ================= DAY TABS ================= */
+
+.tt-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 999px;
+  background: #e5f2f1;
+  color: #064e3b;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tab:hover {
+  background: #c7ece7;
+}
+
+.tab.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* ================= LIST ================= */
+
+.tt-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ================= PERIOD CARD ================= */
+
+.period {
+  width: 100%;                 /* full row */
+  border-radius: 20px;
+  padding: 18px 24px;          /* more breathing space */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+
+  box-shadow: 0 10px 22px rgba(3, 3, 3, 0.08);
+}
+
+.time {
+  font-size: 14px;
+  font-weight: 6oo;
+  color:#ffffff ! important;
+  text-shadow: 0 1px 2px rgba(10, 10, 10, 0.35);
+  white-space: nowrap;        /* prevents wrap */
+}
+
+.text {
+  font-size: 15px;
+  font-weight: 600;
+  text-align: right;
+}
+
+
+/* ================= COLORS ================= */
+
+.theory { background: #3b82f6; }
+.theory-alt { background: #8b5cf6; }
+.theory-green { background: #22c55e; }
+.theory-orange { background: #f97316; }
+.theory-pink { background: #ec4899; }
+.break { background: #9ca3af; }
+.lunch { background: #64748b; }
+.activity { background: #10b981; }
+.lab { background: #ec8e54; }
+.theory-yellow{ background: #bee132}

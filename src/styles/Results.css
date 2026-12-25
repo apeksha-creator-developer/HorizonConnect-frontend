@@ -1,0 +1,158 @@
+.results-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f7c8d8, #cdb7f6, #a8cdf9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.results-container {
+  width: 100%;
+  max-width: 1200px;
+  background: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- HEADER ---------- */
+
+.results-header {
+  background: linear-gradient(90deg, #b48cf0, #f3b2df);
+  padding: 40px;
+  text-align: center;
+  color: white;
+}
+
+.results-header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.results-header p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* ---------- STUDENT INFO ---------- */
+
+.student-info {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding: 30px 40px;
+  border-bottom: 2px solid #eee;
+}
+
+.info-label {
+  color: #777;
+  font-size: 14px;
+}
+
+.info-value {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+/* ---------- TABLE ---------- */
+
+.results-table-section {
+  padding: 40px;
+}
+
+.results-table-section h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.results-table th {
+  background: #b48cf0;
+  color: white;
+  padding: 14px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.results-table td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.results-table tr:hover {
+  background: #faf6ff;
+}
+
+/* ---------- GRADE ---------- */
+
+.grade-badge {
+  background: #4caf50;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ---------- SUMMARY ---------- */
+
+.summary-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px;
+}
+
+.summary-card {
+  background: linear-gradient(90deg, #c7a7fb, #f5b8e3);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.summary-title {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.summary-value {
+  font-size: 34px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* ---------- STATUS ---------- */
+
+.status-section {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.status-badge {
+  background: #4caf50;
+  color: white;
+  padding: 14px 40px;
+  border-radius: 40px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer-text {
+  text-align: center;
+  color: #666;
+  padding-bottom: 30px;
+  font-size: 14px;
+}

@@ -1,83 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Horizon Connect - Login</title>
-  <link rel="stylesheet" href="styles/login.css"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
-  <!-- Top Header with Logo -->
-  <header class="header">
-    <img src="/assets/logo.png" alt="Horizon Connect Logo" class="logo" />
-    <div class="app-title">
-      <h1 class="app-name">Horizon Connect</h1>
-      <p class="subtitle">Connected Officially</p>
-    </div>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizon Connect</title>
+  </head>
 
-  <!-- Centered Login Card -->
-  <main class="container">
-    <section class="card">
-      <h2 class="card-title">Login</h2>
+  <body>
+    <div id="root"></div>
 
-      <!-- USN / Student ID -->
-      <div class="form-group">
-        <label for="usn" class="label">USN / Student ID</label>
-        <input type="text" id="usn" class="input" placeholder="e.g., 1NH20CS001" autocomplete="username">
-      </div>
-
-      <!-- Password (DOB) -->
-      <div class="form-group">
-        <label for="password" class="label">Password</label>
-        <div class="password-wrapper">
-          <input type="password" id="password" class="input" placeholder="Enter your DOB (default)" autocomplete="current-password">
-          <button class="eye-btn" id="togglePassword" aria-label="Show/Hide Password">👁️</button>
-        </div>
-        <p class="hint">Default password is your Date of Birth (DOB)</p>
-      </div>
-
-      <!-- Terms Checkbox -->
-<div class="form-group checkbox-group">
-  <input type="checkbox" id="agree" class="checkbox">
-  <label for="agree" class="checkbox-label">
-    I agree to the
-    <a href="terms.html" target="_blank">Terms & Conditions</a>
-    and
-    <a href="privacy.html" target="_blank">Privacy Policy</a>
-  </label>
-</div>
-
-
-      <!-- Forgot Password -->
-      <div class="links">
-        <a href="#" id="forgotPassword" class="forgot-link">Forgot Password?</a>
-      </div>
-
-      <!-- Login Button -->
-      <button class="btn-primary" id="loginBtn">Login</button>
-
-      <!-- Status/Error -->
-      <p id="status" class="status"></p>
-    </section>
-  </main>
-
-  <script src="scripts/api.js"></script>
-  <script src="scripts/login.js"></script>
-  <script>
-    const toggleBtn = document.getElementById("togglePassword");
-    const passwordInput = document.getElementById("password");
-
-    toggleBtn.addEventListener("click", () => {
-      const isPassword = passwordInput.type === "password";
-      passwordInput.type = isPassword ? "text" : "password";
-      toggleBtn.textContent = isPassword ? "🙈" : "👁️";
-    });
-  </script>
-</body>
-
-</body>
+    <!-- THIS LINE IS REQUIRED -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
